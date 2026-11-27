@@ -18,7 +18,6 @@
 	--mainHeadingBorder: #606060;
 	--mainHeadingColor: #dfdfdf;
 	--footerTextColor: #9f9f9f;
-
 	--header-height: 82px;
 	--navButtonSpacing: 42.35px;
 }
@@ -197,14 +196,14 @@ header a img {
 		flex-direction: column;
 
 		align-items: flex-start;
-		justify-content: center;
+		justify-content: flex-start;
 
 		position: absolute;
 
 		inset: var(--header-height) 0 0 0;
 		height: calc(100vh - var(--header-height));
 
-		padding-inline: 16px;
+		padding: 3rem 0 0 1.5rem;
 		gap: 3rem;
 
 		background-color: var(--mainNavigationUlBackgroundColor);
@@ -378,6 +377,34 @@ button {
 	line-height: 1.5;
 	word-break: break-word;
 	overflow-wrap: break-word;
+}
+
+#parentCard {
+	position: absolute;
+	z-index: 1;
+
+	width: clamp(25rem, 14.803rem + 54.386vw, 63.75rem);
+	height: clamp(25rem, 15.132rem + 52.632vw, 62.5rem);
+
+	top: 50%;
+	left: 50%;
+
+	transform: translate(-50%, -28.625%);
+
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+
+	padding: 2.5rem;
+
+	background-color: #606060;
+	border-radius: 50px;
+
+	transition: all 200ms;
+}
+
+video {
+	border-radius: 8px;
 }
 
 footer {
