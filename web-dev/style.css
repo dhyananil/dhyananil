@@ -197,14 +197,14 @@ header a img {
 		flex-direction: column;
 
 		align-items: flex-start;
-		justify-content: center;
+		justify-content: flex-start;
 
 		position: absolute;
 
 		inset: var(--header-height) 0 0 0;
 		height: calc(100vh - var(--header-height));
 
-		padding-inline: 16px;
+		padding: 3rem 0 0 1.5rem;
 		gap: 3rem;
 
 		background-color: var(--mainNavigationUlBackgroundColor);
